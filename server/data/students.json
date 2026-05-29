@@ -1,0 +1,37 @@
+[
+  {
+    "id": "stu-1",
+    "name": "Jane Doe",
+    "rollNumber": "CS-101",
+    "classSection": "CSE-A",
+    "email": "jane.doe@example.com"
+  },
+  {
+    "id": "stu-2",
+    "name": "John Smith",
+    "rollNumber": "CS-102",
+    "classSection": "CSE-A",
+    "email": "john.smith@example.com"
+  },
+  {
+    "id": "stu-3",
+    "name": "Alice Johnson",
+    "rollNumber": "CS-103",
+    "classSection": "CSE-B",
+    "email": "alice.j@example.com"
+  },
+  {
+    "id": "stu-4",
+    "name": "Bob Brown",
+    "rollNumber": "CS-104",
+    "classSection": "CSE-B",
+    "email": "bob.b@example.com"
+  },
+  {
+    "id": "stu-5",
+    "name": "Charlie Davis",
+    "rollNumber": "CS-105",
+    "classSection": "CSE-C",
+    "email": "charlie.d@example.com"
+  }
+]

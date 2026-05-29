@@ -1,0 +1,32 @@
+[
+  {
+    "date": "2026-05-26",
+    "records": [
+      { "studentId": "stu-1", "status": "Present" },
+      { "studentId": "stu-2", "status": "Present" },
+      { "studentId": "stu-3", "status": "Present" },
+      { "studentId": "stu-4", "status": "Absent" },
+      { "studentId": "stu-5", "status": "Present" }
+    ]
+  },
+  {
+    "date": "2026-05-27",
+    "records": [
+      { "studentId": "stu-1", "status": "Present" },
+      { "studentId": "stu-2", "status": "Present" },
+      { "studentId": "stu-3", "status": "Absent" },
+      { "studentId": "stu-4", "status": "Present" },
+      { "studentId": "stu-5", "status": "Absent" }
+    ]
+  },
+  {
+    "date": "2026-05-28",
+    "records": [
+      { "studentId": "stu-1", "status": "Present" },
+      { "studentId": "stu-2", "status": "Absent" },
+      { "studentId": "stu-3", "status": "Present" },
+      { "studentId": "stu-4", "status": "Present" },
+      { "studentId": "stu-5", "status": "Present" }
+    ]
+  }
+]
